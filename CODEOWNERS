@@ -1,0 +1,7 @@
+# Core functionality
+/src/app.py @mvlita66-art
+/src/backend/database.py @mvlita66-art
+/src/backend/routers/auth.py @mvlita66-art
+
+# Frontend
+/src/static/ @mvlita66-art
